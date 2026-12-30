@@ -29,7 +29,7 @@ I made the unfortunate discovery after the fact that the SAMD21 is not supported
 
 Since QMK did not have support for the SAMD21, I made a simple arduino HID device that uses `<keyboard.h>` to mimic keyboard inputs. To solve this issue, future iterations of the board will have a supported microcontroller onboard.
 
-# V1 Final Results
+## V1 Final Results
 
 After ordering the boards, assembling a sample, writing the firmware, and flashing the application to it ..... it mostly didn't work! Before I explain why, enjoy the (non)beauty shot below of the assembled board (the black PCB looks sick).
 
@@ -39,7 +39,7 @@ The good news is that the bottom row worked! The bad news is the rest of the but
 
 The good news is that the bottom row worked, allowing me to register the the macropad as a simple HID device using the Arduino keyboard library and proving the functionality of the setup.
 
-# Seeed Studio Xiao Macropad V2
+## Seeed Studio Xiao Macropad V2
 
 To amend the issues with the first version of this board, I made a few hardware changes, and looked into setting up a QMK firmware profile for the macropad.
 
@@ -51,6 +51,8 @@ This time, after ordering the boards and assembling a sample ..... It worked!!! 
 
 ![Macro pad V2 IRL board](/assets/img/2026-12-30_images/macro_pad_v2_irl.jpg)
 
+## Enclosures
+
 A couple of my close friends are mechanical engineers, so I requested a simple enclosure design for 3D printing. My friend [Eric Yu](https://www.linkedin.com/in/ericyuqy/) made a very elegant design for the enclosure and even iterated on it for a revision 2! Both versions are shown below. My friend [Mateas Schneider](https://www.linkedin.com/in/mateas-schneider/) 3D printed the enclosures and did some mechanical design review. I used M2 socket head cap screws and heated inserts for both version of the enclosure.
 
 | Version 1 Enclosure | Version 2 Enclosure |
@@ -60,7 +62,7 @@ A couple of my close friends are mechanical engineers, so I requested a simple e
 
 One of the critical problems the enclosures solve is switch alignment. When soldering the switches with no alignment plate (as shown in the images with no enclosure above), they can come out misaligned since the holes for the switches allow for a bit of wiggle room. Both revisions of the enclosure add a mounting/alignment plate that aligns all the switches perfectly in an orthogonal grid, for easy and elegant assembly every time!
 
-# QMK Setup and Via Usage
+## QMK Setup and Via Usage
 
 Once the boards are flashed using the RP2040 drag-and-drop method, they should be ready to register as QMK devices, making them customizable via a [web interface](https://www.usevia.app/).
 
@@ -68,7 +70,7 @@ Simply plug in the macropad to your computer, enable the design tab in the brows
 
 If everything works properly, the device should be recognized properly and the key functionality should be customizable like any other via-capable keyboard.
 
-# Final Remarks
+## Final Remarks
 
 This project was fairly straightforward, but it was a great exercise for using KiCad 10 and troubleshooting. I had a lot of fun making something that I actually use on a daily basis.
 
